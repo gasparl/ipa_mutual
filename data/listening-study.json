@@ -1,0 +1,549 @@
+{
+  "meta": {
+    "citation": "Gooskens, C., van Heuven, V. J., Golubović, J., Schüppert, A., Swarte, F., & Voigt, S. (2018; first published online 2017). Mutual intelligibility between closely related languages in Europe. International Journal of Multilingualism, 15(2), 169–193.",
+    "doi": "https://doi.org/10.1080/14790718.2017.1350185",
+    "url": "https://www.let.rug.nl/gooskens/pdf/publ_ijm_2017.pdf",
+    "tables": [
+      2,
+      3,
+      4
+    ],
+    "unit": "Percent correct in a spoken cloze task",
+    "row": "Native language of listener",
+    "column": "Spoken test language",
+    "participants": "University-educated listeners aged 18–33; 1,833 in the full selected sample.",
+    "cohorts": {
+      "minimal": "No school instruction in the target; self-reported mean exposure below 2 on a 1–5 scale. This does not exclude other language experience.",
+      "all": "All selected participants, including prior exposure and school instruction."
+    },
+    "missing": "No value printed for this cohort and direction in Tables 2–4. Cross-family combinations and the diagonal were not tested.",
+    "precision": "One decimal place as published; not a confidence interval. Pair-specific sample sizes and uncertainty are not supplied in these tables.",
+    "scope": "Task-specific observations, not probabilities that any individual will understand arbitrary speech. They do not measure production ability.",
+    "provenance": "Numeric observations transcribed from the author-hosted PDF and checked visually. Source article CC BY-NC-ND 4.0; article text/artwork are not redistributed. These observations are separate from PHOIBLE."
+  },
+  "groups": [
+    {
+      "name": "Germanic",
+      "languages": [
+        "dan",
+        "nld",
+        "eng",
+        "deu",
+        "swe"
+      ]
+    },
+    {
+      "name": "Romance",
+      "languages": [
+        "fra",
+        "ita",
+        "por",
+        "ron",
+        "spa"
+      ]
+    },
+    {
+      "name": "Slavic",
+      "languages": [
+        "bul",
+        "hrv",
+        "ces",
+        "pol",
+        "slk",
+        "slv"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "listener": "dan",
+      "target": "nld",
+      "all": 13.3,
+      "minimal": 13.3,
+      "table": 2
+    },
+    {
+      "listener": "dan",
+      "target": "eng",
+      "all": 92.1,
+      "minimal": null,
+      "table": 2
+    },
+    {
+      "listener": "dan",
+      "target": "deu",
+      "all": 47.8,
+      "minimal": null,
+      "table": 2
+    },
+    {
+      "listener": "dan",
+      "target": "swe",
+      "all": 56.7,
+      "minimal": 43.8,
+      "table": 2
+    },
+    {
+      "listener": "nld",
+      "target": "dan",
+      "all": 10.5,
+      "minimal": 9.9,
+      "table": 2
+    },
+    {
+      "listener": "nld",
+      "target": "eng",
+      "all": 94.0,
+      "minimal": null,
+      "table": 2
+    },
+    {
+      "listener": "nld",
+      "target": "deu",
+      "all": 75.0,
+      "minimal": null,
+      "table": 2
+    },
+    {
+      "listener": "nld",
+      "target": "swe",
+      "all": 10.4,
+      "minimal": 10.4,
+      "table": 2
+    },
+    {
+      "listener": "eng",
+      "target": "dan",
+      "all": 7.9,
+      "minimal": 7.9,
+      "table": 2
+    },
+    {
+      "listener": "eng",
+      "target": "nld",
+      "all": 10.3,
+      "minimal": 9.6,
+      "table": 2
+    },
+    {
+      "listener": "eng",
+      "target": "deu",
+      "all": 27.7,
+      "minimal": 9.5,
+      "table": 2
+    },
+    {
+      "listener": "eng",
+      "target": "swe",
+      "all": 8.3,
+      "minimal": 8.7,
+      "table": 2
+    },
+    {
+      "listener": "deu",
+      "target": "dan",
+      "all": 16.7,
+      "minimal": 12.5,
+      "table": 2
+    },
+    {
+      "listener": "deu",
+      "target": "nld",
+      "all": 31.1,
+      "minimal": 25.5,
+      "table": 2
+    },
+    {
+      "listener": "deu",
+      "target": "eng",
+      "all": 85.7,
+      "minimal": null,
+      "table": 2
+    },
+    {
+      "listener": "deu",
+      "target": "swe",
+      "all": 10.0,
+      "minimal": 10.0,
+      "table": 2
+    },
+    {
+      "listener": "swe",
+      "target": "dan",
+      "all": 62.5,
+      "minimal": 56.0,
+      "table": 2
+    },
+    {
+      "listener": "swe",
+      "target": "nld",
+      "all": 13.0,
+      "minimal": 13.0,
+      "table": 2
+    },
+    {
+      "listener": "swe",
+      "target": "eng",
+      "all": 89.6,
+      "minimal": null,
+      "table": 2
+    },
+    {
+      "listener": "swe",
+      "target": "deu",
+      "all": 37.0,
+      "minimal": 13.1,
+      "table": 2
+    },
+    {
+      "listener": "fra",
+      "target": "ita",
+      "all": 24.2,
+      "minimal": 22.9,
+      "table": 3
+    },
+    {
+      "listener": "fra",
+      "target": "por",
+      "all": 23.5,
+      "minimal": null,
+      "table": 3
+    },
+    {
+      "listener": "fra",
+      "target": "ron",
+      "all": 11.0,
+      "minimal": null,
+      "table": 3
+    },
+    {
+      "listener": "fra",
+      "target": "spa",
+      "all": 31.5,
+      "minimal": null,
+      "table": 3
+    },
+    {
+      "listener": "ita",
+      "target": "fra",
+      "all": 46.3,
+      "minimal": 18.6,
+      "table": 3
+    },
+    {
+      "listener": "ita",
+      "target": "por",
+      "all": 33.5,
+      "minimal": 23.4,
+      "table": 3
+    },
+    {
+      "listener": "ita",
+      "target": "ron",
+      "all": 10.6,
+      "minimal": 8.7,
+      "table": 3
+    },
+    {
+      "listener": "ita",
+      "target": "spa",
+      "all": 65.7,
+      "minimal": 56.0,
+      "table": 3
+    },
+    {
+      "listener": "por",
+      "target": "fra",
+      "all": 34.3,
+      "minimal": null,
+      "table": 3
+    },
+    {
+      "listener": "por",
+      "target": "ita",
+      "all": 49.4,
+      "minimal": 44.1,
+      "table": 3
+    },
+    {
+      "listener": "por",
+      "target": "ron",
+      "all": 14.7,
+      "minimal": 14.7,
+      "table": 3
+    },
+    {
+      "listener": "por",
+      "target": "spa",
+      "all": 77.4,
+      "minimal": 62.0,
+      "table": 3
+    },
+    {
+      "listener": "ron",
+      "target": "fra",
+      "all": 47.1,
+      "minimal": null,
+      "table": 3
+    },
+    {
+      "listener": "ron",
+      "target": "ita",
+      "all": 57.7,
+      "minimal": 47.2,
+      "table": 3
+    },
+    {
+      "listener": "ron",
+      "target": "por",
+      "all": 22.9,
+      "minimal": 20.7,
+      "table": 3
+    },
+    {
+      "listener": "ron",
+      "target": "spa",
+      "all": 54.0,
+      "minimal": 46.6,
+      "table": 3
+    },
+    {
+      "listener": "spa",
+      "target": "fra",
+      "all": 28.2,
+      "minimal": null,
+      "table": 3
+    },
+    {
+      "listener": "spa",
+      "target": "ita",
+      "all": 45.7,
+      "minimal": 38.2,
+      "table": 3
+    },
+    {
+      "listener": "spa",
+      "target": "por",
+      "all": 37.2,
+      "minimal": 35.7,
+      "table": 3
+    },
+    {
+      "listener": "spa",
+      "target": "ron",
+      "all": 13.6,
+      "minimal": 13.7,
+      "table": 3
+    },
+    {
+      "listener": "bul",
+      "target": "hrv",
+      "all": 29.1,
+      "minimal": 29.2,
+      "table": 4
+    },
+    {
+      "listener": "bul",
+      "target": "ces",
+      "all": 10.6,
+      "minimal": 10.8,
+      "table": 4
+    },
+    {
+      "listener": "bul",
+      "target": "pol",
+      "all": 7.1,
+      "minimal": 7.1,
+      "table": 4
+    },
+    {
+      "listener": "bul",
+      "target": "slk",
+      "all": 16.0,
+      "minimal": 16.0,
+      "table": 4
+    },
+    {
+      "listener": "bul",
+      "target": "slv",
+      "all": 20.6,
+      "minimal": 20.2,
+      "table": 4
+    },
+    {
+      "listener": "hrv",
+      "target": "bul",
+      "all": 19.7,
+      "minimal": 19.7,
+      "table": 4
+    },
+    {
+      "listener": "hrv",
+      "target": "ces",
+      "all": 18.1,
+      "minimal": 18.1,
+      "table": 4
+    },
+    {
+      "listener": "hrv",
+      "target": "pol",
+      "all": 9.5,
+      "minimal": 9.5,
+      "table": 4
+    },
+    {
+      "listener": "hrv",
+      "target": "slk",
+      "all": 23.0,
+      "minimal": 23.0,
+      "table": 4
+    },
+    {
+      "listener": "hrv",
+      "target": "slv",
+      "all": 43.7,
+      "minimal": 41.3,
+      "table": 4
+    },
+    {
+      "listener": "ces",
+      "target": "bul",
+      "all": 13.4,
+      "minimal": 13.4,
+      "table": 4
+    },
+    {
+      "listener": "ces",
+      "target": "hrv",
+      "all": 19.4,
+      "minimal": 19.9,
+      "table": 4
+    },
+    {
+      "listener": "ces",
+      "target": "pol",
+      "all": 35.4,
+      "minimal": 34.3,
+      "table": 4
+    },
+    {
+      "listener": "ces",
+      "target": "slk",
+      "all": 92.7,
+      "minimal": 87.5,
+      "table": 4
+    },
+    {
+      "listener": "ces",
+      "target": "slv",
+      "all": 15.7,
+      "minimal": 16.7,
+      "table": 4
+    },
+    {
+      "listener": "pol",
+      "target": "bul",
+      "all": 13.7,
+      "minimal": 13.7,
+      "table": 4
+    },
+    {
+      "listener": "pol",
+      "target": "hrv",
+      "all": 14.4,
+      "minimal": 14.6,
+      "table": 4
+    },
+    {
+      "listener": "pol",
+      "target": "ces",
+      "all": 26.6,
+      "minimal": 24.0,
+      "table": 4
+    },
+    {
+      "listener": "pol",
+      "target": "slk",
+      "all": 40.7,
+      "minimal": 40.6,
+      "table": 4
+    },
+    {
+      "listener": "pol",
+      "target": "slv",
+      "all": 13.4,
+      "minimal": 13.4,
+      "table": 4
+    },
+    {
+      "listener": "slk",
+      "target": "bul",
+      "all": 10.1,
+      "minimal": 10.1,
+      "table": 4
+    },
+    {
+      "listener": "slk",
+      "target": "hrv",
+      "all": 25.9,
+      "minimal": 24.5,
+      "table": 4
+    },
+    {
+      "listener": "slk",
+      "target": "ces",
+      "all": 95.0,
+      "minimal": null,
+      "table": 4
+    },
+    {
+      "listener": "slk",
+      "target": "pol",
+      "all": 50.7,
+      "minimal": 48.7,
+      "table": 4
+    },
+    {
+      "listener": "slk",
+      "target": "slv",
+      "all": 15.1,
+      "minimal": 16.0,
+      "table": 4
+    },
+    {
+      "listener": "slv",
+      "target": "bul",
+      "all": 18.0,
+      "minimal": 18.6,
+      "table": 4
+    },
+    {
+      "listener": "slv",
+      "target": "hrv",
+      "all": 79.4,
+      "minimal": 71.8,
+      "table": 4
+    },
+    {
+      "listener": "slv",
+      "target": "ces",
+      "all": 18.0,
+      "minimal": 18.1,
+      "table": 4
+    },
+    {
+      "listener": "slv",
+      "target": "pol",
+      "all": 12.8,
+      "minimal": 12.6,
+      "table": 4
+    },
+    {
+      "listener": "slv",
+      "target": "slk",
+      "all": 18.8,
+      "minimal": 18.8,
+      "table": 4
+    }
+  ]
+}
