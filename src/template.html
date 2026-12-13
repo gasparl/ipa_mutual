@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#25362e">
+  <meta name="description" content="An interactive map of shared speech sounds across 46 languages, including all 24 EU official languages. Explore published PHOIBLE inventories, compare IPA symbols, and discover their overlap.">
+  <title>Sound Atlas — The sounds we share</title>
+  <style>/* STYLES */</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to explorer</a>
+<header class="topbar">
+  <a class="brand" href="#" aria-label="Sound Atlas home"><span class="brand-mark" aria-hidden="true">a<span>ɐ</span></span>Sound Atlas<span class="brand-tag">AN INTERACTIVE FIELD GUIDE</span></a>
+  <button class="quiet-button" id="about-button">About the data <span aria-hidden="true">ⓘ</span></button>
+</header>
+<section class="intro" aria-labelledby="page-title">
+  <div><div class="eyebrow">LANGUAGES, THROUGH A DIFFERENT LENS</div><h1 id="page-title">The sounds we <em>share.</em></h1><p>Different words. Familiar sounds. Discover the phonetic common ground<br class="desktop-break"> between European and Asian languages.</p></div>
+  <div class="intro-stat"><strong>46</strong><span>languages</span></div>
+  <div class="intro-stat"><strong>24</strong><span>EU official languages</span></div>
+  <div class="intro-motif" aria-hidden="true"><span>ʃ</span><span>ø</span><span>ŋ</span></div>
+</section>
+<div class="workspace">
+  <aside class="sidebar" aria-label="Language selection">
+    <div class="sidebar-heading"><h2>Your language set</h2><span id="selection-count" class="count-badge">10</span></div>
+    <p class="small muted">Choose languages for the matrix and sound explorer.</p>
+    <label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><input id="language-search" type="search" placeholder="Find a language…" aria-label="Find a language"></label>
+    <div class="presets" aria-label="Language set presets"><button data-preset="EU">EU 24</button><button data-preset="Asia">Asia</button><button data-preset="all">All 46</button><button data-preset="starter" title="Restore the starter language set">Starter set</button></div>
+    <div class="list-label"><span>LANGUAGES</span><button id="clear-selection">Clear</button></div>
+    <div id="language-list" class="language-list"></div>
+    <div class="sidebar-foot"><span class="mini-ipa" aria-hidden="true">/ʃ/</span><div><strong>Symbols, not spelling.</strong><p>IPA gives speech sounds a common alphabet. Select any symbol to get to know it.</p></div></div>
+  </aside>
+  <main id="main" tabindex="-1">
+    <nav class="view-tabs" aria-label="Explorer views">
+      <button data-view="compare" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="12" r="6"/><circle cx="16" cy="12" r="6"/></svg>Compare languages</button>
+      <button data-view="matrix" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>Overlap matrix</button>
+      <button data-view="sounds" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6m4-10v14m5-17v20m5-17v14m4-10v6"/></svg>Explore sounds</button>
+    </nav>
+    <div class="filter-bar"><div class="segmented" aria-label="Sound type"><button data-kind="all" aria-pressed="true">All segments</button><button data-kind="consonant" aria-pressed="false">Consonants</button><button data-kind="vowel" aria-pressed="false">Vowels</button></div><label class="marginal-control"><input id="marginal-toggle" type="checkbox" checked>Include marginal sounds <span title="Sounds marked marginal in the source, such as some loanword phonemes. Unspecified status remains included.">ⓘ</span></label></div>
+    <div id="view-content"></div>
+    <div class="method-note"><span aria-hidden="true">ⓘ</span><p><strong>A map of inventories, not identical pronunciation.</strong> Shared symbols are exact matches in the selected PHOIBLE analyses. Accents and transcription choices affect overlap; tone, stress and rhythm are outside the score. <button class="text-link" id="method-button">How to read this</button></p></div>
+  </main>
+</div>
+<footer><span>Made for curious ears.</span><span>Data: <a href="https://phoible.org/" target="_blank" rel="noopener">PHOIBLE 2.0</a> · 2019 release · Works offline</span><div><button id="download-data">Export inventories</button><button id="reset-button">Reset explorer</button></div></footer>
+<dialog id="sound-dialog" aria-labelledby="sound-title"><div class="dialog-header"><span class="eyebrow">SOUND PROFILE</span><button class="close-button" data-close="sound-dialog" aria-label="Close sound profile">×</button></div><div id="sound-detail"></div></dialog>
+<dialog id="about-dialog" aria-labelledby="about-title">
+  <div class="dialog-header"><span class="eyebrow">BEHIND THE MAP</span><button class="close-button" data-close="about-dialog" aria-label="Close about the data">×</button></div>
+  <h2 id="about-title">A common alphabet.<br>A careful comparison.</h2>
+  <p>The International Phonetic Alphabet (IPA) describes speech sounds. A <strong>phoneme</strong> is a sound category that can distinguish words in a particular language. This map compares the symbols in published phoneme inventories.</p>
+  <h3>What does “overlap” mean?</h3><p>For two inventories A and B, overlap is <strong>shared symbols ÷ all distinct symbols in either inventory</strong> (the Jaccard index). For example, 10 shared symbols out of 40 distinct symbols gives 25%. The two coverage bars also show how much of each inventory is shared. These numbers do not measure intelligibility, language relatedness, or learning difficulty.</p>
+  <h3>The small marks matter</h3><p><span class="ipa">/t/</span> and <span class="ipa">/tʰ/</span> are different entries; the raised h marks aspiration. <span class="ipa">/i/</span> and <span class="ipa">/iː/</span> differ in length. We retain nasalization, palatalization, affricates and diphthongs as recorded. Only Unicode normalization is applied for comparison. No diacritics are stripped and no inventories are merged.</p>
+  <h3>A language has more than one analysis</h3><p>Each language starts with one selected reference inventory, not a definitive or necessarily current standard. Open “Reference inventories” to change it. Sources may analyze length, diphthongs, or allophones differently. A missing symbol means “not listed here”, not “speakers cannot make this sound”. English starts with an RP inventory; Arabic’s available inventory combines descriptions from Safad, Beirut, Damascus and Kuwait. Cantonese starts with Hong Kong Cantonese. Broad language names are navigation labels, not claims about every variety.</p>
+  <h3>What is included?</h3><p>Consonants and vowels are compared; recorded tone symbols are shown separately in the reference details. Missing tone entries do not imply a language lacks tone or pitch accent. Stress, phonotactics, rhythm and sound frequency are not compared. “Include marginal sounds” keeps entries flagged marginal by the source; entries with unspecified status remain included either way. Allophones are shown as source annotations, never added to phoneme counts.</p>
+  <p>The collection includes all 24 EU official languages, five additional European languages, and 17 languages grouped under Asia for navigation. These groups are not exclusive geographical or political claims. “Baltic”, “Slavic”, “Romance”, and similar labels are language branches used as browsing aids.</p>
+  <h3>Sources &amp; reuse</h3><p><strong>Moran, Steven &amp; McCloy, Daniel (eds.). 2019. <a href="https://phoible.org/" target="_blank" rel="noopener">PHOIBLE 2.0.</a></strong> Jena: Max Planck Institute for the Science of Human History. <a href="https://doi.org/10.5281/zenodo.2626687" target="_blank" rel="noopener">Release DOI</a>.</p>
+  <p>Data are extracted from the <a href="https://github.com/phoible/dev/tree/v2.0" target="_blank" rel="noopener">version-pinned v2.0 release</a>. Individual source links and bibliographic keys appear with each inventory. This subset and its adaptations are provided under <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>, following the published PHOIBLE 2.0 attribution. Changes: language subset, display names, navigation groups and default source choices; original phoneme symbols and features are preserved.</p>
+  <p>Read the <a href="https://phoible.org/faq" target="_blank" rel="noopener">PHOIBLE FAQ</a> and <a href="https://phoible.github.io/conventions/" target="_blank" rel="noopener">notation conventions</a>. External references need an internet connection; the explorer itself does not.</p>
+</dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><div class="noscript">Enable JavaScript to use the interactive language map. All data are embedded in this HTML file.</div></noscript>
+<script id="atlas-data" type="application/json">/* DATA */</script>
+<script>/* APP */</script>
+</body>
+</html>
